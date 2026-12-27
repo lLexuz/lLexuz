@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 40" width="168" height="40" role="img" aria-label="Browse projects">
+  <rect x="0.5" y="0.5" width="167" height="39" rx="19.5" fill="#18181b" stroke="#18181b"/>
+  <text x="20" y="25" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="14" font-weight="500" letter-spacing="-0.15" fill="#fafafa">Browse projects</text>
+  <path d="M137.5 20h10.5m-4-4 4 4-4 4" fill="none" stroke="#fafafa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
