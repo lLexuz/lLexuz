@@ -2,4 +2,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero_dark.svg"><img src="assets/hero_light.svg" alt="Apps for desktop and the web. Music players, desktop pets and list trackers, with spring motion and zero Electron." width="100%"></picture>
 <br><br>
 <a href="https://github.com/lLexuz?tab=repositories&q=&type=source"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn_projects_dark.svg"><img src="assets/btn_projects_light.svg" alt="Browse projects"></picture></a>
+<br><br><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolbox_dark.svg"><img src="assets/toolbox_light.svg" alt="C++23, C99, Rust, C#, TypeScript, Python, Qt 6, QML / Qt Quick, egui, WPF / .NET, Win32, Direct3D 11, Linux, Wayland, Hyprland, Windows 11, Material 3, Noctalia" width="100%"></picture>
 </div>
