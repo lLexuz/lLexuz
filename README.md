@@ -7,7 +7,7 @@
 <br><br><br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity_dark.svg"><img src="assets/activity_light.svg" alt="Activity" width="100%"></picture>
 <br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lLexuz/lLexuz/output/stats-dark.svg"><img src="https://raw.githubusercontent.com/lLexuz/lLexuz/output/stats-light.svg" alt="GitHub stats" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lLexuz/lLexuz/output/stats-dark.svg?v=1"><img src="https://raw.githubusercontent.com/lLexuz/lLexuz/output/stats-light.svg?v=1" alt="GitHub stats" width="100%"></picture>
 <br><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lLexuz/lLexuz/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/lLexuz/lLexuz/output/snake-light.svg" alt="Contribution graph being eaten by a snake" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lLexuz/lLexuz/output/snake-dark.svg?v=1"><img src="https://raw.githubusercontent.com/lLexuz/lLexuz/output/snake-light.svg?v=1" alt="Contribution graph being eaten by a snake" width="100%"></picture>
 </div>
