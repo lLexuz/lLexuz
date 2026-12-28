@@ -10,4 +10,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lLexuz/lLexuz/output/stats-dark.svg?v=1"><img src="https://raw.githubusercontent.com/lLexuz/lLexuz/output/stats-light.svg?v=1" alt="GitHub stats" width="100%"></picture>
 <br><br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lLexuz/lLexuz/output/snake-dark.svg?v=1"><img src="https://raw.githubusercontent.com/lLexuz/lLexuz/output/snake-light.svg?v=1" alt="Contribution graph being eaten by a snake" width="100%"></picture>
+<br><br><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer_dark.svg"><img src="assets/footer_light.svg" alt="Thanks for stopping by." width="100%"></picture>
 </div>
