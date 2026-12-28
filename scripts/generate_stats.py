@@ -142,10 +142,8 @@ def render_svg(theme):
             f'<text x="20" y="{ly+92}" font-family="Inter,system-ui,sans-serif" font-size="12" fill="{muted}">No public repository code yet.</text>'
         )
 
-    parts.append('</svg>
-')
-    return "
-".join(parts)
+    parts.append('</svg>')
+    return "\n".join(parts)
 
 for t in ("dark", "light"):
     with open(f"{OUT_DIR}/stats-{t}.svg", "w", encoding="utf-8") as f:
